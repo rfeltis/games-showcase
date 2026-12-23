@@ -1,0 +1,198 @@
+{
+  "wrestlefury": {
+    "order": 1,
+    "name": "WrestleFury",
+    "tagline": "Big sprites. Button mashing. Eight players, one ring.",
+    "category": "Action & Fighting",
+    "players": "1–8 players (same screen)",
+    "tags": ["Arcade Brawler", "Phone Controllers", "Wrestler & Move Creator"],
+    "description": "An early-90s style arcade pro-wrestling brawler for up to eight players on one big screen using keyboards, gamepads, or phones as QR-linked controllers. Create original wrestlers from a huge kit of builds, faces, and attire, choreograph custom moves, and share them in the community library.",
+    "shots": [
+      { "file": "wrestlefury-2.jpg", "label": "Live Ring Action" },
+      { "file": "wrestlefury-3.jpg", "label": "Create a Wrestler" },
+      { "file": "wrestlefury-1.jpg", "label": "Main Menu" }
+    ]
+  },
+  "script-fighter": {
+    "order": 2,
+    "name": "Script Fighter II: Hyper Threading Edition",
+    "tagline": "Twelve coding-agent fighters. Up to six players. One expanding stage.",
+    "category": "Action & Fighting",
+    "players": "1–6 fighters + spectators",
+    "tags": ["2D Fighter", "CPU Bots", "Spectator Boosts"],
+    "description": "A private multiplayer 2D arcade fighter featuring twelve AI-themed characters — including Clawd, Ko-Dex, Co-Pilot, CursorAI, Ollama, Gemini, and Jensen — each with a signature special move. Fight free-for-all across a stage that widens for every extra challenger, with Tek parries, dashes, CPU fighters, and spectator item drops.",
+    "shots": [
+      { "file": "script-fighter-3.jpg", "label": "Live Match" },
+      { "file": "script-fighter-2.jpg", "label": "Fighter Select" },
+      { "file": "script-fighter-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "creature-derby": {
+    "order": 3,
+    "name": "Creature Derby",
+    "tagline": "Draw fast. Race weird.",
+    "category": "Drawing & Physics",
+    "players": "1–20 players",
+    "tags": ["WebGL 3D", "Matter.js Physics", "Classic, Battle & Nightmare Modes"],
+    "description": "You have 20 seconds to sketch a side-view creature. Your actual strokes become an articulated physics skeleton that scrambles down Doodle Downs in WebGL. Whip for risky speed boosts, or switch to Battle mode for a balloon-popping kart-racer lap with item boxes and Nightmare Fuel mode.",
+    "shots": [
+      { "file": "creature-derby-3.jpg", "label": "Doodle Downs Race" },
+      { "file": "creature-derby-2.jpg", "label": "20-Second Sketch Pad" },
+      { "file": "creature-derby-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "bridge-brawl": {
+    "order": 4,
+    "name": "Bridge Brawl",
+    "tagline": "Draw it. Drive it. Duck.",
+    "category": "Drawing & Physics",
+    "players": "1–8 players",
+    "tags": ["Physics Builder", "Bolt Bot Solo", "Escalating Traffic"],
+    "description": "Everyone gets 20 seconds to connect one bridge point-by-point across a random canyon gap — no repairs or second chances. Then that single bridge faces an escalating gauntlet from bicycles to double-decker buses and tank convoys, with comic splashes and fireballs until one builder survives.",
+    "shots": [
+      { "file": "bridge-brawl-3.jpg", "label": "Bridge Construction" },
+      { "file": "bridge-brawl-2.jpg", "label": "Room & Gauntlet Lobby" },
+      { "file": "bridge-brawl-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "battle-blobs": {
+    "order": 5,
+    "name": "Battle Blobs",
+    "tagline": "Small blobs. Big trouble.",
+    "category": "Drawing & Physics",
+    "players": "1–12 players",
+    "tags": ["Auto-Battler", "Free-for-All & Pairs", "5-Round Tournament"],
+    "description": "Draw a closed bacteria outline — tiny and fast or huge with room for heavy gear — bolt on blades, nets, hammers, or flamethrowers, and enter a five-round auto-battle tournament. Trigger your species special on cooldown while dodging arena saws and a closing danger zone.",
+    "shots": [
+      { "file": "battle-blobs-3.jpg", "label": "Specimen Workshop" },
+      { "file": "battle-blobs-2.jpg", "label": "Lab Setup" },
+      { "file": "battle-blobs-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "raft-rats": {
+    "order": 6,
+    "name": "Raft Rats",
+    "tagline": "One raft. Many rats.",
+    "category": "Drawing & Physics",
+    "players": "1–8 players",
+    "tags": ["Co-op / Competitive", "Shared Raft", "River Hazards"],
+    "description": "Sketch your rat, collaborate to build one shared raft from planks, barrels, and rope, then ride a treacherous river together. Grab passing treasure chests while bailing water, patching cracked planks, ducking under low bridges, and rescuing crewmates — if the raft sinks, nobody wins.",
+    "shots": [
+      { "file": "raft-rats-3.jpg", "label": "Shared Raft Builder" },
+      { "file": "raft-rats-2.jpg", "label": "Draw Your Rat" },
+      { "file": "raft-rats-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "hot-streak": {
+    "order": 7,
+    "name": "Hot Streak",
+    "tagline": "Betting, racing, and screaming.",
+    "category": "Cards & Tabletop",
+    "players": "2–8 players",
+    "tags": ["WebGL 3D Table", "Board Game", "Original Soundtracks"],
+    "description": "A 3D WebGL multiplayer adaptation of the chaotic mascot-betting board game. Snake-draft safe or risky betting tickets on four off-brand mascots, secretly slip a sabotage card into the race deck, then watch them swerve, collide, crawl, and fold off the track across three high-stakes races.",
+    "shots": [
+      { "file": "hot-streak-3.jpg", "label": "Live Betting Table" },
+      { "file": "hot-streak-2.jpg", "label": "3D Racetrack Lobby" },
+      { "file": "hot-streak-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "coup": {
+    "order": 8,
+    "name": "Coup",
+    "tagline": "Bluff your way to the last seat.",
+    "category": "Cards & Tabletop",
+    "players": "2–6 players",
+    "tags": ["WebGL 3D", "Social Deduction", "Real-Time Bluffing"],
+    "description": "A real-time, server-authoritative game of influence and deception rendered on a moody 3D WebGL table. Hold two hidden character cards, claim any role you want to tax, assassinate, or steal, and decide whether to call out a rival’s bluff or let it slide.",
+    "shots": [
+      { "file": "coup-2.jpg", "label": "Private Table Lobby" },
+      { "file": "coup-3.jpg", "label": "Roles & Rules Guide" },
+      { "file": "coup-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "bohnanza": {
+    "order": 9,
+    "name": "Bohnanza",
+    "tagline": "Plant beans. Trade like crazy. Harvest gold.",
+    "category": "Cards & Tabletop",
+    "players": "3–5 farmers (with bots)",
+    "tags": ["Trading Card Game", "Procedural SVG Art", "AI Bots"],
+    "description": "A multiplayer web adaptation of the classic bean-trading card game with custom cartoon bean artwork and bots to fill empty seats. Keep your hand in strict order, plant crops in your fields, haggle furiously with other farmers, and harvest big stacks for gold coins.",
+    "shots": [
+      { "file": "bohnanza-3.jpg", "label": "Bean Fields & Hand" },
+      { "file": "bohnanza-2.jpg", "label": "Farm Table Setup" },
+      { "file": "bohnanza-1.jpg", "label": "Title Screen" }
+    ]
+  },
+  "trivia-jam": {
+    "order": 10,
+    "name": "Trivia Jam",
+    "tagline": "Fast-paced party trivia with streaks and a Final Round Wager.",
+    "category": "Party & Social",
+    "players": "1–12 players (with bots)",
+    "tags": ["9 Wild Themes", "135 Questions", "Speed Bonuses"],
+    "description": "Gather up to twelve players (or fill seats with AI bots) for quick-fire trivia across nine offbeat themes — from Pop Culture and Food to Bird Nesting Practices, Skateboarding, and Chemistry. Rack up streak multipliers, speed bonuses, and risk it all on the Final Round Wager.",
+    "shots": [
+      { "file": "trivia-jam-3.jpg", "label": "Live Trivia Round" },
+      { "file": "trivia-jam-2.jpg", "label": "Theme & Bot Lobby" },
+      { "file": "trivia-jam-1.jpg", "label": "Title & Avatar Picker" }
+    ]
+  },
+  "whiteboard": {
+    "order": 11,
+    "name": "Inkroom",
+    "tagline": "High-framerate multiplayer WebGL whiteboard.",
+    "category": "Party & Social",
+    "players": "Multiplayer rooms",
+    "tags": ["PixiJS WebGL", "Live Cursors", "Stickers & PNG Export"],
+    "description": "A silky-smooth shared infinite-feel canvas powered by PixiJS and WebSockets. Create a room with a shareable invite link, sketch together with live remote cursors, stamp resizable SVG stickers, paste images to doodle over, and export crisp high-res PNGs.",
+    "shots": [
+      { "file": "whiteboard-3.jpg", "label": "Stickers & Drawing Tools" },
+      { "file": "whiteboard-2.jpg", "label": "Shared Canvas" },
+      { "file": "whiteboard-1.jpg", "label": "Create or Join Board" }
+    ]
+  },
+  "fishtank": {
+    "order": 12,
+    "name": "Fishtank",
+    "tagline": "One tank. Everyone.",
+    "category": "Solo & Chill",
+    "players": "Shared persistent world",
+    "tags": ["24/7 Ecosystem", "Draw Fish & Plants", "Graveyard & Custom Tanks"],
+    "description": "A living, server-simulated aquarium shared by every visitor around the clock. Draw custom fish, plants, and decorations; feed the tank, clean the water, or spin up your own custom-rule tank. Fish school, hunt, hide, breed across generations, and leave behind life stories in the graveyard.",
+    "shots": [
+      { "file": "fishtank-1.jpg", "label": "Live Shared Aquarium" },
+      { "file": "fishtank-2.jpg", "label": "Water Quality & Diary" },
+      { "file": "fishtank-3.jpg", "label": "Fish Graveyard" }
+    ]
+  },
+  "freecell": {
+    "order": 13,
+    "name": "FreeCell",
+    "tagline": "Classic Microsoft-compatible deals on a gleaming WebGL Aero table.",
+    "category": "Solo & Chill",
+    "players": "Solo",
+    "tags": ["WebGL Cards", "1,000,000 Deals", "Illustrated Court Cards"],
+    "description": "A richly crafted client-side FreeCell solitaire featuring iridescent Aero glass controls, hand-coded double-ended illustrated court cards, and all one million classic numbered deals. Includes wave-animated auto-moves, smart hints, win streaks, full keyboard support, and a fireworks victory celebration.",
+    "shots": [
+      { "file": "freecell-1.jpg", "label": "Deal #617 Aero Table" },
+      { "file": "freecell-2.jpg", "label": "Smart Hint Highlight" },
+      { "file": "freecell-3.jpg", "label": "Mid-Game Play" }
+    ]
+  },
+  "guesswork": {
+    "order": 14,
+    "name": "Guesswork",
+    "tagline": "Endless five-letter word play — offline-capable PWA.",
+    "category": "Solo & Chill",
+    "players": "Solo + Friend Challenges",
+    "tags": ["Offline PWA", "22 Badges", "Shareable Word Links"],
+    "description": "A Wordle-style five-letter word game without the once-a-day wait: finish a word and tap Next Word to keep going through a shuffled deck of 1,885 answers. Tracks day streaks, win streaks, guess distributions, and 22 unlockable badges, plus encoded links to challenge friends on any word.",
+    "shots": [
+      { "file": "guesswork-2.jpg", "label": "Active Word Puzzle" },
+      { "file": "guesswork-3.jpg", "label": "Stats & 22 Badges" },
+      { "file": "guesswork-1.jpg", "label": "Fresh Board" }
+    ]
+  }
+}
